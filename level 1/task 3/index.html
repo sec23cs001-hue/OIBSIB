@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TempX - Smart Temperature Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-wrapper">
+        <header class="main-header">
+            <h1>TempX Converter</h1>
+            <p class="tagline">Easily convert Celsius, Fahrenheit, and Kelvin</p>
+        </header>
+        <section class="converter-section">
+            <form id="converter-form" autocomplete="off">
+                <div class="row">
+                    <input type="number" id="temperature" placeholder="Enter value" step="0.01" required>
+                    <select id="unit-from">
+                        <option value="celsius">°C</option>
+                        <option value="fahrenheit">°F</option>
+                        <option value="kelvin">K</option>
+                    </select>
+                    <span class="arrow">→</span>
+                    <select id="unit-to">
+                        <option value="celsius">°C</option>
+                        <option value="fahrenheit">°F</option>
+                        <option value="kelvin">K</option>
+                    </select>
+                </div>
+                <button type="submit" class="convert-btn">Convert</button>
+            </form>
+            <div class="result-card" id="result-card">
+                <div class="input-preview" id="input-preview">-</div>
+                <div class="equals">=</div>
+                <div class="output-preview" id="output-preview">-</div>
+            </div>
+        </section>
+        <section class="history-section">
+            <h2>Recent Conversions</h2>
+            <ul id="history-list" class="history-list">
+                <li class="empty">No conversions yet.</li>
+            </ul>
+            <button id="clear-history" class="clear-btn">Clear History</button>
+        </section>
+        <footer class="footer">
+            <p>&copy; 2026 TempX. All rights reserved.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

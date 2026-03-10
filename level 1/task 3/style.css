@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+body {
+    font-family: 'Montserrat', Arial, sans-serif;
+    background: linear-gradient(120deg, #43cea2 0%, #185a9d 100%);
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.main-wrapper {
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 6px 32px rgba(67,206,162,0.18);
+    max-width: 480px;
+    width: 100%;
+    padding: 0 0 1.5rem 0;
+    margin: 2.5rem 0;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+.main-header {
+    background: linear-gradient(90deg, #43cea2 0%, #185a9d 100%);
+    color: #fff;
+    border-radius: 20px 20px 0 0;
+    padding: 2.2rem 2rem 1.2rem 2rem;
+    text-align: center;
+    box-shadow: 0 2px 12px rgba(67,206,162,0.10);
+}
+.main-header h1 {
+    font-size: 2.1rem;
+    margin-bottom: 0.3rem;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+.tagline {
+    font-size: 1.05rem;
+    opacity: 0.93;
+    font-weight: 400;
+    margin-bottom: 0;
+}
+.converter-section {
+    padding: 2.2rem 2rem 1.2rem 2rem;
+}
+.row {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    margin-bottom: 1.5rem;
+}
+#temperature {
+    padding: 0.7rem 1rem;
+    border-radius: 8px;
+    border: 1.5px solid #185a9d;
+    font-size: 1rem;
+    outline: none;
+    width: 110px;
+    transition: border 0.2s;
+}
+#temperature:focus {
+    border: 1.5px solid #43cea2;
+}
+select {
+    padding: 0.7rem 1rem;
+    border-radius: 8px;
+    border: 1.5px solid #185a9d;
+    font-size: 1rem;
+    outline: none;
+    background: #f8fafc;
+    color: #185a9d;
+    transition: border 0.2s;
+}
+.arrow {
+    font-size: 1.5rem;
+    color: #43cea2;
+    font-weight: bold;
+}
+.convert-btn {
+    background: #185a9d;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.9rem 2.2rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 0.5rem;
+    transition: background 0.2s, transform 0.2s;
+    box-shadow: 0 2px 8px rgba(67,206,162,0.10);
+}
+.convert-btn:hover {
+    background: #43cea2;
+    color: #185a9d;
+    transform: translateY(-2px) scale(1.03);
+}
+.result-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.2rem;
+    background: #f8fafc;
+    border-radius: 12px;
+    box-shadow: 0 1px 6px rgba(67,206,162,0.08);
+    padding: 1.2rem 0.7rem;
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+.input-preview, .output-preview {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #185a9d;
+    min-width: 80px;
+    text-align: center;
+}
+.equals {
+    font-size: 2rem;
+    color: #43cea2;
+    font-weight: bold;
+}
+.history-section {
+    padding: 1.2rem 2rem 0.5rem 2rem;
+}
+.history-section h2 {
+    font-size: 1.1rem;
+    color: #185a9d;
+    margin-bottom: 0.7rem;
+    font-weight: 700;
+}
+.history-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 0.7rem 0;
+    min-height: 2.2rem;
+}
+.history-list li {
+    font-size: 1rem;
+    color: #185a9d;
+    margin-bottom: 0.3rem;
+}
+.history-list .empty {
+    color: #aaa;
+    font-style: italic;
+}
+.clear-btn {
+    background: #fff;
+    color: #185a9d;
+    border: 1.5px solid #185a9d;
+    border-radius: 8px;
+    padding: 0.5rem 1.2rem;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+.clear-btn:hover {
+    background: #185a9d;
+    color: #fff;
+}
+.footer {
+    text-align: center;
+    color: #185a9d;
+    font-size: 0.95rem;
+    margin-top: 1.5rem;
+    opacity: 0.8;
+}
